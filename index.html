@@ -4,8 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Currículo estudantil com identificação, formação e objetivos.">
+  <meta name="theme-color" content="#102a4c">
   <title>Currículo estudantil</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
   <main class="curriculo">
@@ -58,5 +62,13 @@
 
     <footer>Atualize os campos com suas informações antes de compartilhar o currículo.</footer>
   </main>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js")
+          .catch((error) => console.error("Falha ao registrar o service worker:", error));
+      });
+    }
+  </script>
 </body>
 </html>
