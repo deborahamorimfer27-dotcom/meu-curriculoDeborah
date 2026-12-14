@@ -1,3 +1,9 @@
+:root {
+  --azul-escuro: #102a4c;
+  --amarelo: #ffd21f;
+  --branco: #ffffff;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -6,8 +12,8 @@ body {
   min-height: 100vh;
   margin: 0;
   padding: 48px 20px;
-  background: #f1f5f9;
-  color: #1e293b;
+  background: var(--branco);
+  color: var(--azul-escuro);
   font-family: Arial, Helvetica, sans-serif;
   line-height: 1.6;
 }
@@ -24,9 +30,9 @@ body {
   margin-bottom: 24px;
   padding: 32px;
   border-radius: 18px;
-  background: #173b63;
-  color: #fff;
-  box-shadow: 0 12px 30px rgb(23 59 99 / 14%);
+  background: var(--azul-escuro);
+  color: var(--branco);
+  box-shadow: 0 12px 30px rgb(16 42 76 / 14%);
 }
 
 .avatar {
@@ -35,16 +41,17 @@ body {
   width: 76px;
   height: 76px;
   place-items: center;
-  border: 2px solid rgb(255 255 255 / 55%);
+  border: 2px solid var(--branco);
   border-radius: 50%;
-  background: #ffffff1a;
+  background: var(--amarelo);
+  color: var(--azul-escuro);
   font-size: 30px;
   font-weight: 700;
 }
 
 .etiqueta {
   margin: 0 0 4px;
-  color: #bfdbfe;
+  color: var(--amarelo);
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 1.5px;
@@ -58,21 +65,21 @@ h1 {
 
 .subtitulo {
   margin: 8px 0 0;
-  color: #e2e8f0;
+  color: var(--branco);
 }
 
 .cartao {
   margin-bottom: 18px;
   padding: 26px 30px;
-  border: 1px solid #e2e8f0;
+  border: 1px solid var(--amarelo);
   border-radius: 14px;
-  background: #fff;
-  box-shadow: 0 4px 14px rgb(15 23 42 / 4%);
+  background: var(--branco);
+  box-shadow: 0 4px 14px rgb(16 42 76 / 8%);
 }
 
 h2 {
   margin: 0 0 18px;
-  color: #173b63;
+  color: var(--azul-escuro);
   font-size: 20px;
 }
 
@@ -89,7 +96,7 @@ h2 {
 
 dt {
   margin-bottom: 3px;
-  color: #64748b;
+  color: var(--azul-escuro);
   font-size: 13px;
   font-weight: 700;
 }
@@ -97,18 +104,18 @@ dt {
 dd {
   margin: 0;
   overflow-wrap: anywhere;
-  color: #1e293b;
+  color: var(--azul-escuro);
   font-weight: 600;
 }
 
 .texto {
   margin: 0;
-  color: #475569;
+  color: var(--azul-escuro);
 }
 
 footer {
   padding: 8px 4px;
-  color: #64748b;
+  color: var(--azul-escuro);
   font-size: 13px;
   text-align: center;
 }
